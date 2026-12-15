@@ -1,0 +1,518 @@
+{
+  "checked": "2026-12-15",
+  "brand": {
+    "name": "YAJU Furniture",
+    "collection": "YAJU Outdoor",
+    "url": "https://www.yajufurniture.com/outdoor-furniture/",
+    "email": "David@yajufurniture.com",
+    "phone": "+86 136 3637 8019",
+    "address": "Room 313, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China"
+  },
+  "scope": "Catalogue references for project enquiries. Confirm final specifications before ordering.",
+  "models": [
+    {
+      "model": "FC-2601",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Chair: W67 x D79 x H73; Sofa: W160 x D79 x H73; Table: L108 x W55 x H30",
+      "source": "https://www.yajufurniture.com/product/fc-2601/",
+      "catalogue_page": 2
+    },
+    {
+      "model": "FC-2602",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Chair: W64 x D70 x H74; Sofa: W122 x D75 x H74; Table: L88 x W47 x H37.5",
+      "source": "https://www.yajufurniture.com/product/fc-2602/",
+      "catalogue_page": 2
+    },
+    {
+      "model": "FC-WL17",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "Chair: 75 x 75 x 74; Sofa: 193 x 75 x 74; Table: 100 x 50 x 65",
+      "source": "https://www.yajufurniture.com/product/fc-wl17/",
+      "catalogue_page": 2
+    },
+    {
+      "model": "FC-WL14",
+      "category": "Sofa / conversation set",
+      "materials": "Aluminum; 10 cm cushion",
+      "dimensions_cm": "Sofa: 136 x 79 x 81; Chair: 73 x 79 x 81; Table: 90 x 45 x 35",
+      "source": "https://www.yajufurniture.com/product/fc-wl14/",
+      "catalogue_page": 3
+    },
+    {
+      "model": "FC-WL16",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Sofa: 132 x 76 x 79; Chair: 72 x 76 x 79; Table: 100 x 60 x 40",
+      "source": "https://www.yajufurniture.com/product/fc-wl16/",
+      "catalogue_page": 3
+    },
+    {
+      "model": "FC-650",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Sofa: 128 x 72 x 81; Chair: 68 x 72 x 81; Table: 110 x 60 x 40",
+      "source": "https://www.yajufurniture.com/product/fc-650/",
+      "catalogue_page": 3
+    },
+    {
+      "model": "FC-2501",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Chair: W75 x D75 x H70; Sofa: W140 x D75 x H70; Table: L110 x W60 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-2501/",
+      "catalogue_page": 4
+    },
+    {
+      "model": "FC-2512",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Sofa: W118 x D68.5 x H72; Chair: W63 x D68.5 x H72; Table: L89 x W51 x H34",
+      "source": "https://www.yajufurniture.com/product/fc-2512/",
+      "catalogue_page": 4
+    },
+    {
+      "model": "FC-2502",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Chair: W82 x D70 x H70; Sofa: W145 x D70 x H70; Table: L100 x W55 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-2502/",
+      "catalogue_page": 4
+    },
+    {
+      "model": "FC-513",
+      "category": "Sofa / conversation set",
+      "materials": "Aluminum, PE rattan; 10 cm cushion",
+      "dimensions_cm": "Chair: W65 x D83 x H72; Sofa: W178.5 x D83 x H72; Table: L120 x W55 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-513/",
+      "catalogue_page": 5
+    },
+    {
+      "model": "FC-2503",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "3-seat sofa-left: W176 x D69 x H66.5; 3-seat Sofa: W176 x D69 x H66.5",
+      "source": "https://www.yajufurniture.com/product/fc-2503/",
+      "catalogue_page": 5
+    },
+    {
+      "model": "FC-2516",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel; 10 cm cushion",
+      "dimensions_cm": "Sofa: W189 x D70 x H84; Chair: 70 x 58 x 46; Table: 70 x 70 x 46",
+      "source": "https://www.yajufurniture.com/product/fc-2516/",
+      "catalogue_page": 5
+    },
+    {
+      "model": "FC-526",
+      "category": "Sofa / conversation set",
+      "materials": "Aluminum; 10 cm cushion",
+      "dimensions_cm": "Sofas (2): 166 x 77 x 68; Corner chair: 77 x 77 x 68; table: 75 x 75 x 30",
+      "source": "https://www.yajufurniture.com/product/fc-526/",
+      "catalogue_page": 6
+    },
+    {
+      "model": "FC-514",
+      "category": "Sofa / conversation set",
+      "materials": "Aluminum; 10 cm cushion",
+      "dimensions_cm": "Chair: W61 x D83 x H88; Armchair Sofa : 127 x 87 x 88",
+      "source": "https://www.yajufurniture.com/product/fc-514/",
+      "catalogue_page": 6
+    },
+    {
+      "model": "FC-525",
+      "category": "Sofa / conversation set",
+      "materials": "Aluminum; 10 cm cushion",
+      "dimensions_cm": "Corner Chair: W74 x D74 x H72; Sofa: W156 x D74 x H72; Table: L76 x W76 x H32",
+      "source": "https://www.yajufurniture.com/product/fc-525/",
+      "catalogue_page": 6
+    },
+    {
+      "model": "FC-18841",
+      "category": "Sofa / conversation set",
+      "materials": "Steel tube; PE rattan; Polyester fabric + PP fiber filling; 12 cm; 5 mm tempered glass",
+      "dimensions_cm": "Chair: W65 x D67 x H70; Sofa: W116 x D67 x H70; table: L80 x W45 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-18841/",
+      "catalogue_page": 7
+    },
+    {
+      "model": "FC-0917",
+      "category": "Hanging chair with stand",
+      "materials": "PE wicker; 13 cm cushion",
+      "dimensions_cm": "Basket: W90 x D60 x H107; Frame: W100 x D100 x H196",
+      "source": "https://www.yajufurniture.com/product/fc-0917/",
+      "catalogue_page": 9
+    },
+    {
+      "model": "FC-0911",
+      "category": "Cocoon lounge chair",
+      "materials": "Galvanized steel, PE rattan; Cushion included",
+      "dimensions_cm": "W92 x D97 x H137",
+      "source": "https://www.yajufurniture.com/product/fc-0911/",
+      "catalogue_page": 14
+    },
+    {
+      "model": "FC-0912",
+      "category": "Cocoon lounge chair",
+      "materials": "Galvanized steel, PE rattan; Cushion included",
+      "dimensions_cm": "W146 x D100 x H142",
+      "source": "https://www.yajufurniture.com/product/fc-0912/",
+      "catalogue_page": 15
+    },
+    {
+      "model": "FC-N01A-2PCS",
+      "category": "Chair and footstool",
+      "materials": "Galvanized steel, PE round + flat rattan; 7 cm cushion",
+      "dimensions_cm": "Chair: L105 x W65 x H75; Stool: L55 x W40 x H30",
+      "source": "https://www.yajufurniture.com/product/fc-n01a-2pcs/",
+      "catalogue_page": 16
+    },
+    {
+      "model": "FC-1906",
+      "category": "Bistro / lounge set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 58 x 67 x 82; Table: 50 x 50 x 60",
+      "source": "https://www.yajufurniture.com/product/fc-1906/",
+      "catalogue_page": 18
+    },
+    {
+      "model": "FC-0707",
+      "category": "Bistro / lounge set",
+      "materials": "Galvanized steel, PE flat + round rattan; Cushion included",
+      "dimensions_cm": "Chair: W73 x D66 x H80; Table: D48 x H52",
+      "source": "https://www.yajufurniture.com/product/fc-0707/",
+      "catalogue_page": 18
+    },
+    {
+      "model": "FC-5001",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "Armchairs (2): 71 x 69 x 71; Sofa: 71 x 123 x 71; table 1: D55 x 43",
+      "source": "https://www.yajufurniture.com/product/fc-5001/",
+      "catalogue_page": 18
+    },
+    {
+      "model": "FC-1021",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Sofa: 156 x 70 x 74; Chair: 76 x 70 x 74; Table: 110 x 55 x 43",
+      "source": "https://www.yajufurniture.com/product/fc-1021/",
+      "catalogue_page": 19
+    },
+    {
+      "model": "FC-1905KD",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: W64 x D66 x H82; Sofa: W118 x D66 x 82; Table: L75 x W45 x H42",
+      "source": "https://www.yajufurniture.com/product/fc-1905kd/",
+      "catalogue_page": 19
+    },
+    {
+      "model": "FC-4001",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE rattan; 5 cm cushion",
+      "dimensions_cm": "Sofa: W116 x D59 x H78; Chair: W59 x D59 x H78; Table: W89.5 x D50 x H41",
+      "source": "https://www.yajufurniture.com/product/fc-4001/",
+      "catalogue_page": 19
+    },
+    {
+      "model": "FC-2204KD",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, Polyester rope; 7 cm cushion",
+      "dimensions_cm": "Chair: W62 x D66 x H78; Sofa: W149 x D66 x H78; Table: L90 x W55 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-2204kd/",
+      "catalogue_page": 20
+    },
+    {
+      "model": "FC-2204",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, Polyester rope; 7 cm cushion",
+      "dimensions_cm": "Chair: W62 x D66 x H78; Sofa: W149 x D66 x H78; Table: L90 x W55 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-2204/",
+      "catalogue_page": 20
+    },
+    {
+      "model": "FC-1915",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: D67 x W68 x H75; Sofa: D67 x W118 x H75; Table: D86 x W46 x H42",
+      "source": "https://www.yajufurniture.com/product/fc-1915/",
+      "catalogue_page": 20
+    },
+    {
+      "model": "FC-0710",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE rattan; 6 cm cushion",
+      "dimensions_cm": "Armchair: 68 x 74 x 55; Sofa: 126 x 74 x 55; Table: 90 x 55 x 40",
+      "source": "https://www.yajufurniture.com/product/fc-0710/",
+      "catalogue_page": 21
+    },
+    {
+      "model": "FC-0711",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Three seater: 175 x 71 x 66; Double seater: 118 x 71 x 66; Table: 100 x 60 x 35",
+      "source": "https://www.yajufurniture.com/product/fc-0711/",
+      "catalogue_page": 21
+    },
+    {
+      "model": "FC-4012",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "corner Sofa: W174 x D66 x 82; left Sofa : W158 x D66 x 82; Table: L100 x W50 x H40",
+      "source": "https://www.yajufurniture.com/product/fc-4012/",
+      "catalogue_page": 21
+    },
+    {
+      "model": "FC-0713",
+      "category": "Outdoor dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 4 cm cushion",
+      "dimensions_cm": "Chair: W56 x D61 x H81.5; Table: Dia. 120 x 75",
+      "source": "https://www.yajufurniture.com/product/fc-0713/",
+      "catalogue_page": 22
+    },
+    {
+      "model": "FC-0712",
+      "category": "Outdoor dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 57 x 61 x 86.5; Table: 150 x 90 x 74",
+      "source": "https://www.yajufurniture.com/product/fc-0712/",
+      "catalogue_page": 22
+    },
+    {
+      "model": "FC-0714",
+      "category": "Outdoor dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 4 cm cushion",
+      "dimensions_cm": "Chair: W56 x D61 x H81.5; Table: L160 x W90 x H75",
+      "source": "https://www.yajufurniture.com/product/fc-0714/",
+      "catalogue_page": 22
+    },
+    {
+      "model": "FC-630",
+      "category": "Bistro / lounge set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 60 x 59 x 82.5; Table : 50 x 50 x H60",
+      "source": "https://www.yajufurniture.com/product/fc-630/",
+      "catalogue_page": 23
+    },
+    {
+      "model": "FC-RC01",
+      "category": "Bistro / lounge set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: W62 x D89 x H96; Table: L45 x W45 x H43",
+      "source": "https://www.yajufurniture.com/product/fc-rc01/",
+      "catalogue_page": 23
+    },
+    {
+      "model": "FC-1001",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 58 x 62 x 78; Sofa: 108 x 62 x 78; Table: 75 x 40 x 38",
+      "source": "https://www.yajufurniture.com/product/fc-1001/",
+      "catalogue_page": 23
+    },
+    {
+      "model": "FC-1007",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 60 x 62 x 84; Sofa: 115 x 62 x 84; Table: 78 x 47 x 45",
+      "source": "https://www.yajufurniture.com/product/fc-1007/",
+      "catalogue_page": 24
+    },
+    {
+      "model": "FC-1008",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 59 x 61 x 79; Sofa: 117 x 61 x 79; Table: 80 x 47 x 41",
+      "source": "https://www.yajufurniture.com/product/fc-1008/",
+      "catalogue_page": 24
+    },
+    {
+      "model": "FC-1010",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 58 x 62 x 78; Sofa: 108 x 62 x 78; Table: 75 x 40 x 38",
+      "source": "https://www.yajufurniture.com/product/fc-1010/",
+      "catalogue_page": 24
+    },
+    {
+      "model": "FC-419",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 61 x 70 x 80; Sofa: 111 x 70 x 80; Table: 85 x 45 x 42",
+      "source": "https://www.yajufurniture.com/product/fc-419/",
+      "catalogue_page": 25
+    },
+    {
+      "model": "FC-420",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "ARMCHAIR: 59 x 64 x 74; Sofa: 110 x 64 x 74; Table: 83.5 x 45 x 37",
+      "source": "https://www.yajufurniture.com/product/fc-420/",
+      "catalogue_page": 25
+    },
+    {
+      "model": "FC-1029",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Sofa: L128 x D69 x H63 corner: L69 x L69 x H63; Stool: L60 x W60 x H32 Table: L60 x W60 x H32",
+      "source": "https://www.yajufurniture.com/product/fc-1029/",
+      "catalogue_page": 25
+    },
+    {
+      "model": "FC-1030",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "Lounge: 143 x 75 x 63; Double: 131 x 77 x 63; Table: 65 x 65 x 30",
+      "source": "https://www.yajufurniture.com/product/fc-1030/",
+      "catalogue_page": 26
+    },
+    {
+      "model": "FC-1908",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "three seat 2*arm Sofa: 182 x 66 x 71; three seat 1*arm Sofa: 175 x 66 x 71",
+      "source": "https://www.yajufurniture.com/product/fc-1908/",
+      "catalogue_page": 26
+    },
+    {
+      "model": "FC-2202",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "Double seat: 141 x 78 x 62; Corner seat: 78 x 78 x 62; Table: 63 x 63 x 30",
+      "source": "https://www.yajufurniture.com/product/fc-2202/",
+      "catalogue_page": 26
+    },
+    {
+      "model": "FC-1033",
+      "category": "Outdoor daybed",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Sofa: 70 x 78 x 65; Stool: 60 x 67 x 32; Table: 58 x 30 x 58",
+      "source": "https://www.yajufurniture.com/product/fc-1033/",
+      "catalogue_page": 27
+    },
+    {
+      "model": "FC-1063",
+      "category": "Outdoor daybed",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "155 x 132 x 70",
+      "source": "https://www.yajufurniture.com/product/fc-1063/",
+      "catalogue_page": 27
+    },
+    {
+      "model": "FC-417",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Chair: 75 x 78 x 85 Sofa: 187 x 78 x 85; Table: 140 x 80 x 68 Stool: 41 x 41 x 36",
+      "source": "https://www.yajufurniture.com/product/fc-417/",
+      "catalogue_page": 27
+    },
+    {
+      "model": "FC-401",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Chair: 72 x 68 x 68; Sofa: 124 x 68 x 68; Table: 90 x 50 x 33",
+      "source": "https://www.yajufurniture.com/product/fc-401/",
+      "catalogue_page": 28
+    },
+    {
+      "model": "FC-1923",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE rattan; 8 cm cushion",
+      "dimensions_cm": "Chair: 82 x 68 x 63; Sofa: 181 x 68 x 63; Table: 102 x 56 x 39",
+      "source": "https://www.yajufurniture.com/product/fc-1923/",
+      "catalogue_page": 28
+    },
+    {
+      "model": "FC-1922",
+      "category": "Sofa / conversation set",
+      "materials": "Galvanized steel, PE rattan; 8 cm cushion",
+      "dimensions_cm": "Chair: 82 x 68 x 63; Sofa: 142 x 68 x 63; Table: 102 x 56 x 39",
+      "source": "https://www.yajufurniture.com/product/fc-1922/",
+      "catalogue_page": 29
+    },
+    {
+      "model": "FC-315",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 62 x 88 x 66; Sofa: 117 x 88 x 66; Table: 140 x 80 x 67",
+      "source": "https://www.yajufurniture.com/product/fc-315/",
+      "catalogue_page": 29
+    },
+    {
+      "model": "FC-418",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: 58.5 x 67 x 76 Sofa: 160 x 67 x 76; Stool: 45 x 45 x 36 Table: 120 x 70 x 69",
+      "source": "https://www.yajufurniture.com/product/fc-418/",
+      "catalogue_page": 29
+    },
+    {
+      "model": "FC-3661",
+      "category": "Outdoor dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 5 cm cushion",
+      "dimensions_cm": "Chair: W60 x D59 x H82.5; Table: L196 x W98 x H73",
+      "source": "https://www.yajufurniture.com/product/fc-3661/",
+      "catalogue_page": 30
+    },
+    {
+      "model": "FC-1041Grey",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "left Sofa: 172 x 68 x 78 right Sofa: 182 x 68 x 78; Table: 140 x 80 x 68 Stool: 45 x 45 x 38",
+      "source": "https://www.yajufurniture.com/product/fc-1041grey/",
+      "catalogue_page": 30
+    },
+    {
+      "model": "FC-1040G",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Left bench: 179 x 65 x 73; Right bench: 171 x 65 x 73; table: 144 x 74 x 67",
+      "source": "https://www.yajufurniture.com/product/fc-1040g/",
+      "catalogue_page": 30
+    },
+    {
+      "model": "FC-1040",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "Left bench: 179 x 65 x 73 Right bench: 171 x 65 x 73; Table: 144 x 74 x 67 Stool: 45 x 45 x 38",
+      "source": "https://www.yajufurniture.com/product/fc-1040/",
+      "catalogue_page": 31
+    },
+    {
+      "model": "FC-1043",
+      "category": "Lounge dining set",
+      "materials": "Galvanized steel, PE flat + round rattan; 10 cm cushion",
+      "dimensions_cm": "Left sofa: 172 x 68 x 78; Right sofa: 182 x 68 x 78; table: 140 x 80 x 68",
+      "source": "https://www.yajufurniture.com/product/fc-1043/",
+      "catalogue_page": 31
+    },
+    {
+      "model": "FC-1061",
+      "category": "Sun lounger",
+      "materials": "Galvanized steel; 5 cm cushion",
+      "dimensions_cm": "198 x 60 x 35",
+      "source": "https://www.yajufurniture.com/product/fc-1061/",
+      "catalogue_page": 31
+    },
+    {
+      "model": "FC-1060",
+      "category": "Sun lounger",
+      "materials": "Galvanized steel, PE flat + round rattan; 8 cm cushion",
+      "dimensions_cm": "size: 198 x 60 x 28",
+      "source": "https://www.yajufurniture.com/product/fc-1060/",
+      "catalogue_page": 32
+    },
+    {
+      "model": "FC-TC01",
+      "category": "Convertible sofa / daybed",
+      "materials": "Galvanized steel, PE flat rattan; 8 cm cushion",
+      "dimensions_cm": "Sofa: 123 x 90 x 95; Bed: 182 x 110",
+      "source": "https://www.yajufurniture.com/product/fc-tc01/",
+      "catalogue_page": 32
+    }
+  ]
+}
