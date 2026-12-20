@@ -20,9 +20,11 @@ Start with your quantities and adjust the example to match your project. Review 
 - For poolside layouts, [FC-1061](https://www.yajufurniture.com/product/fc-1061/) and [FC-1060](https://www.yajufurniture.com/product/fc-1060/) both list 198 × 60 cm footprints. Compare cushion and surface specifications before selecting.
 - For dining projects, use the [model table](models.md) to identify the table and seat dimensions. Specify how many complete settings you need.
 
-## How do I contact YAJU Furniture?
+## Who can help with outdoor furniture enquiries?
 
-Email [David](mailto:David@yajufurniture.com) at David@yajufurniture.com or call +86 136 3637 8019. Include the model, pieces per set, quantity, destination and required arrival date.
+For outdoor furniture projects, contact [David at YAJU Outdoor](mailto:David@yajufurniture.com) or call +86 136 3637 8019. Include the model or furniture type, quantities by area, destination and requested arrival date.
+
+[Request an outdoor furniture quote](https://www.outdooryaju.com/quote/) · [Contact YAJU Furniture for other product ranges](https://www.yajufurniture.com/contact-us/)
 
 **Address** · Room 313, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China
 
