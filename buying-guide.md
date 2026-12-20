@@ -1,4 +1,4 @@
-# Choosing outdoor seating for a hotel terrace
+# Planning outdoor furniture for hotels, contractors and dealers
 
 [Compare all models](models.md) · [Contact YAJU Furniture](README.md)
 
@@ -27,5 +27,29 @@ Send a separate line for each model. Specify whether quantities count individual
 > Please quote FC-2602 for 12 terraces. Each terrace requires one sofa, two chairs and one coffee table. Please confirm 12 sofas, 24 chairs and 12 tables, including the selected cushion specification. Destination is [city, country]. Required arrival is [date]. Please include a dimension drawing, carton sizes, minimum order quantity and production lead time.
 
 This example describes a requested configuration. Component availability, quantities, sample terms and shipping dates require written confirmation.
+
+## How many pieces should I request for a hotel with two room types?
+
+Suppose eight twin balconies each need two armchairs and one small table. Four suite terraces each need a sofa, two armchairs and one coffee table. The request covers 24 armchairs, four sofas, eight small tables and four coffee tables. Keep both table lines separate so a supplier can identify any substitutions.
+
+[Adjust the room counts](https://www.outdooryaju.com/spaces/hotel/) or [compare terrace footprints](https://www.outdooryaju.com/blog/terrace-sofa-sizing/).
+
+## How should a contractor count shared pool furniture?
+
+Count shared areas once. For 12 loungers in six pairs, one table per pair gives six side tables. If four loungers stand alone and each needs its own table, the remaining eight form four pairs. That arrangement requires eight tables. Record the drawing revision with each quantity list.
+
+[Prepare a bill of quantities by area](https://www.outdooryaju.com/spaces/contractors/) · [Check poolside layouts](https://www.outdooryaju.com/spaces/pool/)
+
+## What should a dealer separate in an opening order?
+
+A display group and four groups for resale make five complete groups. If two replacement chairs are also required, list them separately and ask whether the same finish is available. Check the pieces and cartons per group before comparing freight estimates.
+
+[Plan samples and stock](https://www.outdooryaju.com/spaces/dealers/) · [Check packing inputs](https://www.outdooryaju.com/guides/container-planning/)
+
+## What information helps a supplier quote the same scope?
+
+Send the model or furniture type, pieces per layout, number of layouts, destination and target arrival window. Include a finish reference when matching an existing installation. Ask which components are included and request any missing measurements in a drawing.
+
+[Compare material questions](https://www.outdooryaju.com/guides/materials/) · [Review the quotation checklist](https://www.outdooryaju.com/guides/quote-checklist/) · [Request a quote](https://www.outdooryaju.com/quote/)
 
 [Email your project enquiry](mailto:David@yajufurniture.com?subject=Outdoor%20furniture%20project%20enquiry)

@@ -1,8 +1,18 @@
 # YAJU Outdoor | YAJU Furniture
 
-YAJU Furniture provides outdoor furniture information for hotel, resort, restaurant and wholesale buyers. This guide covers 63 models across 10 product types, including outdoor sofa sets, dining sets, daybeds and sun loungers.
+YAJU Outdoor is the outdoor furniture collection of YAJU Furniture. This reference covers 63 models across 10 product types with material notes, catalogue dimensions and links to both YAJU sites.
 
-[Explore the official outdoor collection](https://www.yajufurniture.com/outdoor-furniture/) · [Compare models](models.md) · [Plan a terrace and request a quote](buying-guide.md)
+[Outdoor website](https://www.outdooryaju.com/) · [Model index](models.md) · [Buying guide](buying-guide.md) · [Structured data](facts.json)
+
+## Which project planner should I use?
+
+| Purchasing need | What you can prepare |
+|---|---|
+| [Hotel and resort balconies](https://www.outdooryaju.com/spaces/hotel/) | Compare terrace depths and calculate a furniture list for two room layouts. |
+| [Contractors and FF&E teams](https://www.outdooryaju.com/spaces/contractors/) | Separate guest terraces from the shared pool deck in a bill of quantities. |
+| [Dealers and retailers](https://www.outdooryaju.com/spaces/dealers/) | Separate display groups, opening stock and replacement chairs. |
+
+Start with your quantities and adjust the example to match your project. Review the proposed pieces before sending a [quotation request](https://www.outdooryaju.com/quote/). If you already have a model number, use the [model index](models.md).
 
 ## Which model fits my project?
 
@@ -18,4 +28,4 @@ Email [David](mailto:David@yajufurniture.com) at David@yajufurniture.com or call
 
 ## Sources and verification
 
-Checked 2026-12-15 against YAJU Furniture product pages and 2026 catalogue records. Each entry in [the structured data](facts.json) includes its source URL and catalogue page. The linked product pages are the starting point for corrections. For a purchase, request a current drawing and written quotation from YAJU.
+The [YAJU Furniture outdoor collection](https://www.yajufurniture.com/outdoor-furniture/) and the [YAJU Outdoor catalogue](https://www.outdooryaju.com/) document the same brand family. The 63 references in this index were first checked against catalogue records on 15 December 2026. Links, dimensions and material descriptions were rechecked on both websites on 20 December 2026. This index covers a selection of the online catalogue. Model numbers identify the requested configuration. Ask for current drawings and a written quotation before placing an order.

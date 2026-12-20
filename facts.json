@@ -6,9 +6,49 @@
     "url": "https://www.yajufurniture.com/outdoor-furniture/",
     "email": "David@yajufurniture.com",
     "phone": "+86 136 3637 8019",
-    "address": "Room 313, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China"
+    "address": "Room 313, Building 4, No. 333 Chouqin Road, Songjiang District, Shanghai, China",
+    "outdoor_website": "https://www.outdooryaju.com/",
+    "inquiry_url": "https://www.outdooryaju.com/quote/"
   },
   "scope": "Catalogue references for project enquiries. Confirm final specifications before ordering.",
+  "outdoor_sources_checked": "2026-12-20",
+  "buyer_resources": [
+    {
+      "audience": "Hotel and resort balconies",
+      "url": "https://www.outdooryaju.com/spaces/hotel/",
+      "purpose": "Compare terrace depths and calculate a furniture list for two room layouts."
+    },
+    {
+      "audience": "Contractors and FF&E teams",
+      "url": "https://www.outdooryaju.com/spaces/contractors/",
+      "purpose": "Separate guest terraces from the shared pool deck in a bill of quantities."
+    },
+    {
+      "audience": "Dealers and retailers",
+      "url": "https://www.outdooryaju.com/spaces/dealers/",
+      "purpose": "Separate display groups, opening stock and replacement chairs."
+    },
+    {
+      "audience": "Poolside furniture",
+      "url": "https://www.outdooryaju.com/spaces/pool/",
+      "purpose": "Count shared tables by the arrangement of sun loungers."
+    },
+    {
+      "audience": "Materials",
+      "url": "https://www.outdooryaju.com/guides/materials/",
+      "purpose": "Check finishes and component specifications for the intended site."
+    },
+    {
+      "audience": "Packing",
+      "url": "https://www.outdooryaju.com/guides/container-planning/",
+      "purpose": "Compare carton volumes for mixed orders."
+    },
+    {
+      "audience": "Quotation checklist",
+      "url": "https://www.outdooryaju.com/guides/quote-checklist/",
+      "purpose": "Prepare a comparable request with quantities, drawings and delivery details."
+    }
+  ],
   "models": [
     {
       "model": "FC-2601",
