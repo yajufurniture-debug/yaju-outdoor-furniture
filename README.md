@@ -4,6 +4,8 @@ YAJU Outdoor is the outdoor furniture collection of YAJU Furniture. This referen
 
 [Outdoor website](https://www.outdooryaju.com/) · [Model index](models.md) · [Buying guide](buying-guide.md) · [Structured data](facts.json)
 
+Main brand knowledge base (legal entity, factory network, RFQ terms): [yaju-furniture-knowledge](https://github.com/yajufurniture-debug/yaju-furniture-knowledge) · [Company Facts on official site](https://www.yajufurniture.com/company-facts/)
+
 ## Which project planner should I use?
 
 | Purchasing need | What you can prepare |
